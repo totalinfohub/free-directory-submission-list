@@ -143,3 +143,4 @@ An extensive and curated list of free, high-authority directory submission sites
 | 03 | `https://www.digabusiness.com/` | 18 | Free / Paid | ✅ |
 | 04 | `https://www.best-financial-directory.com/` | 11 | Free / Paid | ✅ |
 | 05 | `https://www.usinvestmentdirectory.com/` | 09 | Free / Paid | ✅ |
+| 06 | `https://saascity.io/` | 64 | Free / Paid | ✅ |
